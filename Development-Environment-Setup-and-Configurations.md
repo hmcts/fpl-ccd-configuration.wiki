@@ -21,7 +21,7 @@
 * Now navigate to parent directory, `cd ..`
 * Add required services, `IDAM_ADMIN_USER=idamOwner@hmcts.net IDAM_ADMIN_PASSWORD=**ASK A TEAM MEMBER FOR THE VALUE** ./bin/configurer/add-services.sh`
 * Add roles, `IDAM_ADMIN_USER=idamOwner@hmcts.net IDAM_ADMIN_PASSWORD=**ASK A TEAM MEMBER FOR THE VALUE** ./bin/configurer/add-roles.sh`
-* Add users, ./bin/configurer/add-users.sh`
+* Add users, `./bin/configurer/add-users.sh`
 * Enable CCD definitions, `./bin/configurer/import-ccd-definition.sh`
 * Give it 2-5 minutes (just enough time!) for services to initialise
 * Open a web browser and navigate to `http://localhost:3451`. This will redirect you to the ccd web interface.
