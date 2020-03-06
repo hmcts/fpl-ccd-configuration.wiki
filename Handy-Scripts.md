@@ -16,7 +16,7 @@ curl --insecure --fail --show-error -X POST "${s2s_host}/lease" -H "Content-Type
 ## Fixing Preview Login Issue
 This script may fix an issue where your build on the preview environment fails due to be unable to log in with a valid username and password. The issue occurs because the redirect URI does not get set properly. Make sure that the VPN is up whilst running this script.
 ### Usage
-
+Either replace `'"$1"'` with your PR number or save the script (such as letMeLogin.sh) and call it using:
 ```bash
 ./letMeLogin <PR_NUM>
 ```
