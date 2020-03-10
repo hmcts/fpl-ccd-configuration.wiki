@@ -1,3 +1,4 @@
+* [HMCTS Reform Process](https://hmcts.github.io/onboarding/person/#person)
 * [New to Core Case Data (CDD)](https://tools.hmcts.net/confluence/display/RCCD/New+to+CCD+-+Watch+this+and+Read+This)
 * [Core Case Data Supported Field Types](https://tools.hmcts.net/confluence/display/RCCD/CCD+Supported+Field+Types)
 * [Core Case Data Technical Architecture](https://tools.hmcts.net/confluence/display/RCCD/CCD+Technical+Architecture)
