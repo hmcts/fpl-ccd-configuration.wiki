@@ -2,7 +2,7 @@ Applicant e2e fails for demo if reference data doesn't populate the address. if 
 
 in enterApplicantEventPage.js, change the below method to populate the address (instead of ref data)
 
-  enterApplicantDetails(applicant) {
+  'enterApplicantDetails(applicant) {
     const elementIndex = 0;
 
     I.fillField(this.fields(elementIndex).applicant.name, applicant.name);
@@ -14,4 +14,4 @@ in enterApplicantEventPage.js, change the below method to populate the address (
     I.fillField(this.fields(elementIndex).applicant.mobileNumber, applicant.mobileNumber);
     I.fillField(this.fields(elementIndex).applicant.jobTitle, applicant.jobTitle);
     I.fillField(this.fields(elementIndex).applicant.email, applicant.email);
-  },
+  }'
