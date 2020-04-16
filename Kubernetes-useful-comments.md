@@ -13,7 +13,9 @@ k describe pod (pod name)
 k delete pod
 
 helm install / upgrade
+
 helm list 
+
 helm install --dry-run --debug fpl-case-service --generate-name -f fpl-case-service/values.yaml > output.yaml
 
 
