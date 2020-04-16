@@ -6,11 +6,11 @@
 
 > k config use-context aat-00-aks (jump between contexts)
 
-> k get pods 
-> k get pods -n admin (can see flux pods) 
-> k logs (pod name) (might require to add -n admin if you want different namespace) 
-> k describe pod (pod name)
-> k delete pod
+    k get pods 
+    k get pods -n admin (can see flux pods) 
+    k logs (pod name) (might require to add -n admin if you want different namespace) 
+    k describe pod (pod name)
+    k delete pod
 
 > helm install / upgrade
 > helm list 
