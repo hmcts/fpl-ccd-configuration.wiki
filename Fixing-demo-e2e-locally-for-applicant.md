@@ -14,4 +14,4 @@ in enterApplicantEventPage.js, change the below method to populate the address (
     I.fillField(this.fields(elementIndex).applicant.mobileNumber, applicant.mobileNumber);
     I.fillField(this.fields(elementIndex).applicant.jobTitle, applicant.jobTitle);
     I.fillField(this.fields(elementIndex).applicant.email, applicant.email);
-  }```
+  }
