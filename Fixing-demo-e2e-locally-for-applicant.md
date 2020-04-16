@@ -1,6 +1,6 @@
 Applicant e2e fails for demo if reference data doesn't populate the address. if you want to fix this locally to pass the e2e you can change the following files: 
 
-in enterApplicantEventPage.js, change the below method enterApplicantDetails to populate the address (instead of ref data)
+in enterApplicantEventPage.js, change the below method *enterApplicantDetails* to populate the address (instead of ref data)
 
   ```
   enterApplicantDetails(applicant) {
@@ -28,3 +28,5 @@ in enterApplicantEventPage.js, change the below method enterApplicantDetails to 
     I.fillField(this.fields(elementIndex).applicant.jobTitle, applicant.jobTitle);
     I.fillField(this.fields(elementIndex).applicant.email, applicant.email);
   }
+
+NOTE: you will need to update the applicant fixture to ensure it has all of the fields that's populated in enterAddressManually method
