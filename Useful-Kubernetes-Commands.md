@@ -38,3 +38,5 @@ helm install --dry-run --debug fpl-case-service --generate-name -f fpl-case-serv
 
 ### Useful tools
 A [handy utility](https://github.com/ahmetb/kubectx) to make switching between namespaces and contexts easier
+
+Kubernetes can be set up to be integrated with IntelliJ following [this guide](https://www.jetbrains.com/help/idea/kubernetes.html)
