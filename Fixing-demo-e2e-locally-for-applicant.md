@@ -4,7 +4,6 @@ in enterApplicantEventPage.js, change the below method to populate the address (
 
   enterApplicantDetails(applicant) {
     const elementIndex = 0;
-
     I.fillField(this.fields(elementIndex).applicant.name, applicant.name);
     I.fillField(this.fields(elementIndex).applicant.pbaNumber, applicant.pbaNumber);
     I.fillField(this.fields(elementIndex).applicant.clientCode, applicant.clientCode);
