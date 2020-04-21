@@ -1,5 +1,7 @@
 ## Azure
 
+[List of all `az aks` commands](https://docs.microsoft.com/en-us/cli/azure/aks?view=azure-cli-latest)
+
 ### Access different clusters using
 ```sh
 az aks get-credentials --resource-group RESOURCE_GROUP --name NAME --subscription SUBSCRIPTION --overwrite
@@ -8,7 +10,7 @@ Replace the values with the one you can connect to, can be found in Portal Azure
 
 ## Kubernetes
 
-[List of all kubectl commands](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands)
+[List of all `kubectl` commands](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands)
 
 ### Reduce typing:
 ```sh
@@ -37,7 +39,7 @@ k get hr -n family-public-law # check the status of the helm release
 
 ## Helm
 
-[List of all helm commands](https://helm.sh/docs/helm/)
+[List of all `helm` commands](https://helm.sh/docs/helm/)
 
 ### Inspecting Releases
 ```sh
