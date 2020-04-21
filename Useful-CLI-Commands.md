@@ -2,7 +2,7 @@
 
 ### Access different clusters using
 ```sh
-az aks get-credentials --resource-group aat-00-rg --name aat-00-aks --subscription DCD-CFTAPPS-STG --overwrite
+az aks get-credentials --resource-group RESOURCE_GROUP --name NAME --subscription SUBSCRIPTION --overwrite
 ```
 Replace the values with the one you can connect to, can be found in Portal Azure Kubernetes Service
 
