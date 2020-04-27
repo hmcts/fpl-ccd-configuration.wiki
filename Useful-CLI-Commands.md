@@ -41,6 +41,11 @@ k get hr -n family-public-law # check the status of the helm release
 
 [List of all `helm` commands](https://helm.sh/docs/helm/)
 
+### Adding hmctspublic charts repo
+```sh
+helm repo add hmctspublic https://hmctspublic.azurecr.io/helm/v1/repo/
+```
+
 ### Inspecting Releases
 ```sh
 helm {install|upgrade}
