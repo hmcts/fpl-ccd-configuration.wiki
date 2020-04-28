@@ -48,7 +48,7 @@ helm repo add hmctspublic https://hmctspublic.azurecr.io/helm/v1/repo/
 
 ### Update dependencies
 ```sh
-helm dependency update fpl-case-service
+helm dependency update charts/fpl-case-service
 ```
 
 ### Inspecting Releases
