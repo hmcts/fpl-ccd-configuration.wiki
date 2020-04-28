@@ -46,6 +46,11 @@ k get hr -n family-public-law # check the status of the helm release
 helm repo add hmctspublic https://hmctspublic.azurecr.io/helm/v1/repo/
 ```
 
+### Update dependencies
+```sh
+helm dependency update fpl-case-service
+```
+
 ### Inspecting Releases
 ```sh
 helm {install|upgrade}
