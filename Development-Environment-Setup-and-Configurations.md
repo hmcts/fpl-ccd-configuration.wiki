@@ -7,12 +7,12 @@
 ## Setup Steps
 * Clone the FPLA project. From the terminal run `git clone https://github.com/hmcts/fpl-ccd-configuration.git`
 * Change directory into the just cloned project by running `cd fpl-ccd-configuration`
-* Initialise the ccd-docker repository, run the below two commands
+* Initialise the `fpla-docker` repository, run the below two commands
   * `git submodule init`
   * `git submodule update`
 * Copy over the private docker images (see prerequisites) into this (ccd-docker) directory
-* Change directory into the `ccd-docker` (You should be in `fpl-ccd-configuration` at this point) and load the private docker images copied in the previous step. Images can be loaded by running `docker load -i [IMAGE_NAME]`
-* Whilst still in ccd-docker directory, run the following commands
+* Change directory into the `fpla-docker` (You should be in `fpl-ccd-configuration` at this point) and load the private docker images copied in the previous step. Images can be loaded by running `docker load -i [IMAGE_NAME]`
+* Whilst still in `fpla-docker` directory, run the following commands
    * `./ccd enable backend frontend  sidam sidam-local sidam-local-ccd dm-store`
    * `docker network create ccd-network`
    * `./ccd compose up -d`
@@ -22,7 +22,8 @@
 * Add required services, `IDAM_ADMIN_USER=idamOwner@hmcts.net IDAM_ADMIN_PASSWORD=**ASK A TEAM MEMBER FOR THE VALUE** ./bin/configurer/add-services.sh`
 * Add roles, `IDAM_ADMIN_USER=idamOwner@hmcts.net IDAM_ADMIN_PASSWORD=**ASK A TEAM MEMBER FOR THE VALUE** ./bin/configurer/add-roles.sh`
 * Add users, `./bin/configurer/add-users.sh`
-* Enable CCD definitions, `./bin/configurer/import-ccd-definition.sh`
+* Enable CCD definitions, `./bin/import-ccd-definition.sh`
+* Generate custom user mappings `./bin/generate-local-user-mappings.sh`
 * Give it 2-5 minutes (just enough time!) for services to initialise
-* Open a web browser and navigate to `http://localhost:3451`. This will redirect you to the ccd web interface.
+* Open a web browser and navigate to `http://localhost:3451` (for ccd web interface) or `http://localhost:3333` (for ExUI).
 
